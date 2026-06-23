@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Cicasso Düsseldorf — Beste Pizza in Flingern | Direkt bestellen, ohne Gebühren</title>
+<meta name="description" content="Pizzeria Cicasso in Düsseldorf (Erkrather Str. 188). Authentische Pizza, Pizzabrötchen, Pasta & mehr. Halal. Direkt bestellen per WhatsApp — Lieferung & Abholung. Tisch reservieren.">
+<!-- ============================================================
+     REDESIGN DEMO — built by AI Solutions (Ibrahim TK) for:
+     Pizzeria Cicasso — Erkrather Str. 188, 40233 Düsseldorf
+     Real data: Tel +49 211 92418321 · WhatsApp +49 1578 9566780 · 4.8★ (463)
+     NOTE: menu prices are INDICATIVE placeholders — confirm with owner.
+     ============================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#d8392a; --red-d:#b32a1d; --char:#1a1613; --char2:#252019; --gold:#e0a637;
+    --cream:#f8f1e7; --paper:#fffdf9; --muted:#857a6c; --line:#ece0cf; --wa:#25D366;
+    --shadow:0 22px 60px rgba(30,18,8,.20);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;color:var(--char);background:var(--cream);line-height:1.65}
+  h1,h2,h3,.display{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;font-weight:400}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;cursor:pointer;border:none;transition:.22s;letter-spacing:.3px;font-family:'Inter',sans-serif}
+  .btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d);transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#1da851;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.8);color:#fff}.btn-ghost:hover{background:#fff;color:var(--char)}
+  .eyebrow{color:var(--gold);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12px;font-family:'Inter',sans-serif}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(26,22,19,.95);backdrop-filter:blur(10px)}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+  .logo{font-family:'Bebas Neue',sans-serif;font-size:30px;color:#fff;letter-spacing:2px}
+  .logo span{color:var(--red)}
+  .nav-links{display:flex;gap:22px;align-items:center}
+  .nav-links a{text-decoration:none;font-size:14px;color:#efe6d8;font-weight:500}
+  .nav-links a:hover{color:var(--gold)}
+  .lang{background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:30px;padding:5px 12px;font-size:12px;font-weight:600;cursor:pointer}
+  .menu-btn{display:none;background:none;border:none;font-size:26px;cursor:pointer;color:#fff}
+
+  .hero{position:relative;min-height:90vh;display:flex;align-items:center;
+    background:linear-gradient(rgba(18,12,8,.55),rgba(18,12,8,.72)),
+    url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=2000&auto=format&fit=crop') center/cover}
+  .hero .wrap{color:#fff}
+  .hero h1{font-size:clamp(54px,9vw,120px);line-height:.92;margin:12px 0 8px}
+  .hero h1 span{color:var(--gold)}
+  .hero p{font-size:19px;max-width:560px;color:#f1e8da;margin-bottom:14px;font-weight:300}
+  .stars{display:flex;align-items:center;gap:10px;margin-bottom:24px;font-size:15px;color:#fff;flex-wrap:wrap}
+  .stars b{color:var(--gold);font-size:18px}
+  .pillbadge{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:3px 12px;font-size:12px;font-weight:600}
+  .hero-cta{display:flex;gap:13px;flex-wrap:wrap}
+
+  .strip{background:var(--red);color:#fff;font-size:13.5px;letter-spacing:.6px;text-align:center;padding:13px 10px;font-weight:600}
+
+  section{padding:82px 0}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 48px}
+  .sec-head h2{font-size:clamp(40px,5.5vw,62px);margin:6px 0 12px;color:var(--char)}
+  .sec-head p{color:var(--muted)}
+
+  /* DIRECT ORDER banner */
+  .direct{background:var(--char);color:#fff}
+  .direct .g{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+  .direct h2{font-size:clamp(36px,4.5vw,56px);color:#fff;line-height:1;margin-bottom:14px}
+  .direct h2 span{color:var(--gold)}
+  .direct p{color:#d8cdbd;margin-bottom:14px}
+  .direct .pts{list-style:none}
+  .direct .pts li{padding:7px 0;display:flex;gap:10px;align-items:flex-start;color:#efe6d8}
+  .direct .pts li b{color:var(--gold)}
+  .direct .vis{background:linear-gradient(135deg,#d8392a,#8c1f14);border-radius:18px;padding:34px;text-align:center}
+  .direct .vis .big{font-family:'Bebas Neue',sans-serif;font-size:74px;color:#fff;line-height:.9}
+  .direct .vis small{color:#ffd9d0;font-size:14px}
+
+  /* MENU */
+  .menu{background:var(--paper)}
+  .m-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px}
+  .m-item{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding:13px 0;align-items:baseline}
+  .m-item .nm{font-weight:700;font-size:16px}
+  .m-item .ds{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:2px}
+  .m-item .pr{color:var(--red);font-weight:700;font-size:16px;white-space:nowrap}
+  .m-item .tag{display:inline-block;background:var(--gold);color:#3a2a08;font-size:9px;font-weight:700;padding:2px 7px;border-radius:10px;margin-left:6px;vertical-align:middle;letter-spacing:.5px}
+  .m-right{display:flex;align-items:center;gap:12px}
+  .add-btn{background:var(--red);color:#fff;border:none;border-radius:8px;padding:7px 13px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s}
+  .add-btn:hover{background:var(--red-d);transform:translateY(-1px)}
+  .m-note{text-align:center;color:var(--muted);font-size:12px;margin-top:24px;font-style:italic}
+
+  /* OFFERS */
+  .offers{background:var(--cream)}
+  .off-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .off{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center;transition:.3s;position:relative;overflow:hidden}
+  .off:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .off .ic{font-size:34px;margin-bottom:10px}
+  .off h3{font-size:26px;color:var(--char)}
+  .off .pct{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--red);line-height:.9;margin:6px 0}
+  .off p{color:var(--muted);font-size:14px}
+
+  /* GALLERY */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .gal img{height:220px;width:100%;object-fit:cover;border-radius:12px;transition:.3s}
+  .gal img:hover{transform:scale(1.03);box-shadow:var(--shadow)}
+  .gal .tall{grid-row:span 2;height:auto}
+
+  /* RESERVE + CONTACT */
+  .reserve{background:var(--char);color:#fff}
+  .reserve .g{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+  .reserve h2{font-size:clamp(36px,4.5vw,54px);color:#fff;margin-bottom:8px}
+  .reserve p{color:#d8cdbd;margin-bottom:18px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:#cbbfae;margin-bottom:6px}
+  .field input,.field select{width:100%;padding:12px 14px;border:1px solid #3c352b;border-radius:9px;font-size:15px;font-family:inherit;outline:none;background:#221d17;color:#fff}
+  .field input:focus,.field select:focus{border-color:var(--gold)}
+  .info-row{display:flex;gap:13px;align-items:flex-start;margin-bottom:16px}
+  .info-row .ic{width:40px;height:40px;border-radius:50%;background:#2a241d;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+  .info-row b{display:block;font-size:15px;color:#fff}
+  .info-row span{font-size:14px;color:#bfb4a3}
+  .map-embed{border-radius:14px;overflow:hidden;margin-top:16px;border:1px solid #3c352b}
+  .map-embed iframe{width:100%;height:230px;border:0;display:block}
+  .hours-row{display:flex;justify-content:space-between;border-bottom:1px solid #322b22;padding:6px 0;font-size:14px;color:#d8cdbd}
+
+  /* REVIEWS */
+  .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .tst{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+  .tst .q{color:var(--gold);font-size:34px;font-family:'Bebas Neue',sans-serif;line-height:.5}
+  .tst p{font-size:15px;margin:12px 0}
+  .tst .who{font-weight:600;font-size:14px}.tst .who small{display:block;color:var(--muted);font-weight:400}
+
+  footer{background:#120e0b;color:#bfb4a3;padding:50px 0 24px;text-align:center}
+  footer .logo{font-size:34px;margin-bottom:8px}
+  footer a{color:var(--gold);text-decoration:none}
+  .made{margin-top:20px;font-size:12px;color:#7d7264;border-top:1px solid #2c2620;padding-top:16px}
+  .made b{color:var(--gold)}
+
+  .fab{position:fixed;right:20px;bottom:20px;background:var(--wa);color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,.5);z-index:60}
+
+  .cartbar{position:fixed;left:0;right:0;bottom:0;background:#120e0b;color:#fff;transform:translateY(120%);transition:.3s;z-index:70;box-shadow:0 -8px 30px rgba(0,0,0,.4)}
+  .cartbar.show{transform:translateY(0)}
+  .cartbar .in{max-width:1160px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}
+  .cart-sum{font-size:14px;font-weight:600}.cart-sum b{color:var(--gold)}
+  .cart-list{font-size:12px;color:#bfb4a3;max-width:520px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .cart-actions{display:flex;gap:10px;align-items:center}
+  .cart-clear{background:none;border:1px solid #4a4339;color:#bfb4a3;border-radius:8px;padding:9px 14px;cursor:pointer;font-size:12px}
+
+  @media(max-width:900px){
+    .direct .g,.reserve .g{grid-template-columns:1fr}
+    .m-grid{grid-template-columns:1fr}.off-grid{grid-template-columns:1fr}
+    .gal{grid-template-columns:1fr 1fr}.gal .tall{grid-row:span 1}
+    .tst-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:600px){ .nav-links{display:none}.menu-btn{display:block} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap"><nav>
+    <div class="logo">CIC<span>ASSO</span></div>
+    <div class="nav-links">
+      <a href="#menu" data-de="Speisekarte" data-en="Menu">Speisekarte</a>
+      <a href="#angebote" data-de="Angebote" data-en="Offers">Angebote</a>
+      <a href="#reservieren" data-de="Reservieren" data-en="Reserve">Reservieren</a>
+      <a href="#kontakt" data-de="Kontakt" data-en="Contact">Kontakt</a>
+      <a class="btn btn-red" href="#menu" style="padding:9px 18px" data-de="Online bestellen" data-en="Order online">Online bestellen</a>
+      <button class="lang" id="langBtn">EN</button>
+    </div>
+    <button class="menu-btn" onclick="document.querySelector('.nav-links').style.display='flex'">☰</button>
+  </nav></div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow" data-de="Erkrather Str. 188 · Düsseldorf-Flingern" data-en="Erkrather Str. 188 · Düsseldorf-Flingern">Erkrather Str. 188 · Düsseldorf-Flingern</div>
+    <h1>BESTE <span>PIZZA</span><br>IN DÜSSELDORF</h1>
+    <p data-de="Frische Zutaten, knuspriger Teig, original italienisch. Pizza, Pizzabrötchen, Pasta & mehr — direkt zu dir." data-en="Fresh ingredients, crispy dough, truly Italian. Pizza, pizza-bread rolls, pasta & more — straight to you.">Frische Zutaten, knuspriger Teig, original italienisch. Pizza, Pizzabrötchen, Pasta &amp; mehr — direkt zu dir.</p>
+    <div class="stars">⭐⭐⭐⭐⭐ <b>4.8</b> <span data-de="· 463 Google-Bewertungen" data-en="· 463 Google reviews">· 463 Google-Bewertungen</span> <span class="pillbadge">🥙 Halal</span> <span class="pillbadge" data-de="🛵 Lieferung &amp; Abholung" data-en="🛵 Delivery &amp; pickup">🛵 Lieferung &amp; Abholung</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="#menu" data-de="🍕 Jetzt bestellen" data-en="🍕 Order now">🍕 Jetzt bestellen</a>
+      <a class="btn btn-ghost" href="tel:+4921192418321" data-de="📞 Anrufen" data-en="📞 Call">📞 Anrufen</a>
+    </div>
+  </div>
+</div>
+
+<div class="strip" data-de="🔥 Direkt bei uns bestellen — schneller, persönlicher & ohne hohe Liefer-Gebühren · Täglich bis 01:45 Uhr geöffnet" data-en="🔥 Order direct with us — faster, more personal & without high delivery fees · Open daily until 01:45">🔥 Direkt bei uns bestellen — schneller, persönlicher &amp; ohne hohe Liefer-Gebühren · Täglich bis 01:45 Uhr geöffnet</div>
+
+<!-- DIRECT ORDER -->
+<section class="direct">
+  <div class="wrap">
+    <div class="g">
+      <div>
+        <div class="eyebrow" style="color:var(--gold)" data-de="Direkt bestellen" data-en="Order direct">Direkt bestellen</div>
+        <h2 data-de="Mehr Gewinn pro <span>Bestellung</span>" data-en="More profit per <span>order</span>">Mehr Gewinn pro <span>Bestellung</span></h2>
+        <p data-de="Lieferdienste nehmen bis zu 30% Provision pro Bestellung. Mit eigener Online-Bestellung per WhatsApp behältst du den vollen Umsatz — und die Kundendaten." data-en="Delivery apps take up to 30% commission per order. With your own WhatsApp ordering, you keep the full revenue — and the customer data.">Lieferdienste nehmen bis zu 30% Provision pro Bestellung. Mit eigener Online-Bestellung per WhatsApp behältst du den vollen Umsatz — und die Kundendaten.</p>
+        <ul class="pts">
+          <li><b>✓</b> <span data-de="Bestellung direkt aufs WhatsApp des Ladens" data-en="Orders sent straight to the shop's WhatsApp">Bestellung direkt aufs WhatsApp des Ladens</span></li>
+          <li><b>✓</b> <span data-de="Keine Provision an Drittanbieter" data-en="No commission to third parties">Keine Provision an Drittanbieter</span></li>
+          <li><b>✓</b> <span data-de="Eigene Stammkunden statt anonymer Plattform-Kunden" data-en="Your own regulars instead of anonymous platform customers">Eigene Stammkunden statt anonymer Plattform-Kunden</span></li>
+        </ul>
+      </div>
+      <div class="vis">
+        <div class="big">0%</div>
+        <small data-de="Provision bei Direktbestellung" data-en="commission on direct orders">Provision bei Direktbestellung</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-de="Digitale Speisekarte" data-en="Digital menu">Digitale Speisekarte</div>
+      <h2 data-de="Unsere Favoriten" data-en="Our favourites">Unsere Favoriten</h2>
+      <p data-de="Wähle deine Gerichte und sende die Bestellung mit einem Tipp per WhatsApp." data-en="Pick your dishes and send your order with one tap via WhatsApp.">Wähle deine Gerichte und sende die Bestellung mit einem Tipp per WhatsApp.</p>
+    </div>
+    <div class="m-grid">
+      <div class="m-item"><div><span class="nm">Pizza Margherita</span><span class="ds">Tomate, Mozzarella, Basilikum</span></div><span class="pr">€7,50</span></div>
+      <div class="m-item"><div><span class="nm">Pizza Salami</span><span class="ds">Tomate, Mozzarella, Salami</span></div><span class="pr">€9,00</span></div>
+      <div class="m-item"><div><span class="nm">Pizza Cicasso Spezial <span class="tag" data-de="SPEZIAL" data-en="SIGNATURE">SPEZIAL</span></span><span class="ds" data-de="Unsere Hausspezialität" data-en="Our house special">Unsere Hausspezialität</span></div><span class="pr">€11,50</span></div>
+      <div class="m-item"><div><span class="nm">Pizza Hawaii</span><span class="ds">Tomate, Mozzarella, Schinken, Ananas</span></div><span class="pr">€9,50</span></div>
+      <div class="m-item"><div><span class="nm">Pizzabrötchen <span class="tag" data-de="BELIEBT" data-en="POPULAR">BELIEBT</span></span><span class="ds" data-de="Knusprig gefüllt — der Cicasso-Klassiker" data-en="Crispy filled — the Cicasso classic">Knusprig gefüllt — der Cicasso-Klassiker</span></div><span class="pr">€8,50</span></div>
+      <div class="m-item"><div><span class="nm">Party Pizza 60×40 cm</span><span class="ds" data-de="Perfekt für Events &amp; Feiern" data-en="Perfect for events &amp; parties">Perfekt für Events &amp; Feiern</span></div><span class="pr">€26,90</span></div>
+      <div class="m-item"><div><span class="nm">Pasta Quattro Formaggi</span><span class="ds">Vier-Käse-Sauce</span></div><span class="pr">€9,50</span></div>
+      <div class="m-item"><div><span class="nm">Schnitzel mit Pommes</span><span class="ds">Wiener Art, hausgemacht</span></div><span class="pr">€12,90</span></div>
+      <div class="m-item"><div><span class="nm">Cheeseburger Menü</span><span class="ds" data-de="Mit Pommes &amp; Getränk" data-en="With fries &amp; drink">Mit Pommes &amp; Getränk</span></div><span class="pr">€11,90</span></div>
+      <div class="m-item"><div><span class="nm">Tiramisu</span><span class="ds" data-de="Hausgemacht" data-en="Homemade">Hausgemacht</span></div><span class="pr">€4,90</span></div>
+    </div>
+    <p class="m-note" data-de="Beispielpreise zur Demonstration — die vollständige Karte wird mit euren echten Preisen aktualisiert." data-en="Indicative demo prices — the full menu will be updated with your real prices.">Beispielpreise zur Demonstration — die vollständige Karte wird mit euren echten Preisen aktualisiert.</p>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offers" id="angebote">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-de="Aktuelle Angebote" data-en="Current offers">Aktuelle Angebote</div>
+      <h2 data-de="Angebote &amp; Aktionen" data-en="Offers &amp; deals">Angebote &amp; Aktionen</h2>
+    </div>
+    <div class="off-grid">
+      <div class="off"><div class="ic">💸</div><h3 data-de="Direkt-Rabatt" data-en="Direct discount">Direkt-Rabatt</h3><div class="pct">10%</div><p data-de="Rabatt bei Direktbestellung über die Website (statt Lieferdienst)." data-en="Off when you order direct on the website (instead of a delivery app).">Rabatt bei Direktbestellung über die Website (statt Lieferdienst).</p></div>
+      <div class="off"><div class="ic">🎉</div><h3 data-de="Party Pizza" data-en="Party Pizza">Party Pizza</h3><div class="pct">60×40</div><p data-de="Riesen-Pizza für Feiern, Büro &amp; Events — auf Vorbestellung." data-en="Giant pizza for parties, office & events — pre-order.">Riesen-Pizza für Feiern, Büro &amp; Events — auf Vorbestellung.</p></div>
+      <div class="off"><div class="ic">🕛</div><h3 data-de="Spät-Lieferung" data-en="Late delivery">Spät-Lieferung</h3><div class="pct">01:45</div><p data-de="Wir liefern täglich bis spät in die Nacht — auch für den Hunger danach." data-en="We deliver daily until late at night — for the late-night cravings too.">Wir liefern täglich bis spät in die Nacht — auch für den Hunger danach.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-de="Galerie" data-en="Gallery">Galerie</div>
+      <h2 data-de="Frisch aus dem Ofen" data-en="Fresh from the oven">Frisch aus dem Ofen</h2>
+    </div>
+    <div class="gal">
+      <img class="tall" src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?q=80&w=900&auto=format&fit=crop" alt="Pizza">
+      <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=900&auto=format&fit=crop" alt="Margherita">
+      <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?q=80&w=900&auto=format&fit=crop" alt="Pizza fresh">
+      <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?q=80&w=900&auto=format&fit=crop" alt="Pasta">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=900&auto=format&fit=crop" alt="Burger">
+      <img class="tall" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=900&auto=format&fit=crop" alt="Pizza slices">
+      <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=900&auto=format&fit=crop" alt="Tiramisu">
+    </div>
+  </div>
+</section>
+
+<!-- RESERVE + CONTACT -->
+<section class="reserve" id="reservieren">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" style="color:var(--gold)" data-de="Tisch reservieren &amp; Kontakt" data-en="Reserve a table &amp; contact">Tisch reservieren &amp; Kontakt</div>
+      <h2 data-de="Reservieren &amp; Besuchen" data-en="Reserve &amp; Visit">Reservieren &amp; Besuchen</h2>
+    </div>
+    <div class="g">
+      <div>
+        <h3 style="font-size:28px;margin-bottom:6px" data-de="Tisch anfragen" data-en="Request a table">Tisch anfragen</h3>
+        <p data-de="Wir bestätigen deine Reservierung per WhatsApp." data-en="We confirm your reservation via WhatsApp.">Wir bestätigen deine Reservierung per WhatsApp.</p>
+        <form onsubmit="return reserve(event)">
+          <div class="field"><label data-de="Name" data-en="Name">Name</label><input required type="text" id="rn"></div>
+          <div class="field"><label data-de="Personen" data-en="Guests">Personen</label>
+            <select id="rp"><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+          <div class="field"><label data-de="Datum &amp; Uhrzeit" data-en="Date &amp; time">Datum &amp; Uhrzeit</label><input type="text" id="rt" placeholder="z.B. Fr 20:00"></div>
+          <button class="btn btn-wa" style="width:100%" type="submit" data-de="✆ Reservierung per WhatsApp senden" data-en="✆ Send reservation via WhatsApp">✆ Reservierung per WhatsApp senden</button>
+        </form>
+        <p id="rmsg" style="display:none;margin-top:12px;color:#7CFC9A;font-weight:600;text-align:center"></p>
+      </div>
+      <div>
+        <div class="info-row"><div class="ic">📍</div><div><b data-de="Adresse" data-en="Address">Adresse</b><span>Erkrather Str. 188, 40233 Düsseldorf</span></div></div>
+        <div class="info-row"><div class="ic">📞</div><div><b data-de="Telefon" data-en="Phone">Telefon</b><span>+49 211 92418321</span></div></div>
+        <div class="info-row"><div class="ic">💬</div><div><b>WhatsApp</b><span>+49 1578 9566780</span></div></div>
+        <h3 style="font-size:24px;margin:18px 0 8px;color:#fff" data-de="Öffnungszeiten" data-en="Opening hours">Öffnungszeiten</h3>
+        <div class="hours-row"><span data-de="Täglich" data-en="Daily">Täglich</span><span>11:00 – 01:45</span></div>
+        <div class="hours-row"><span data-de="Lieferung" data-en="Delivery">Lieferung</span><span>11:00 – 01:45</span></div>
+        <div class="map-embed"><iframe loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Pizzeria+Cicasso+Erkrather+Str+188+D%C3%BCsseldorf&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-de="Bewertungen" data-en="Reviews">Bewertungen</div>
+      <h2 data-de="Das sagen unsere Gäste" data-en="What our guests say">Das sagen unsere Gäste</h2>
+    </div>
+    <div class="tst-grid">
+      <div class="tst"><div class="q">“</div><p data-de="Sehr gute Qualität, sehr lecker — knusprig und die Produkte sind super frisch." data-en="Very good quality, very tasty — crunchy and the products are very fresh.">Sehr gute Qualität, sehr lecker — knusprig und die Produkte sind super frisch.</p><div class="who" data-de="Google-Bewertung" data-en="Google review">Google-Bewertung</div></div>
+      <div class="tst"><div class="q">“</div><p data-de="Die beste Pizza in Deutschland und die Leute waren so zuvorkommend. Ein toller Abend!" data-en="The best pizza in Germany and the people were so considerate. A wonderful evening!">Die beste Pizza in Deutschland und die Leute waren so zuvorkommend. Ein toller Abend!</p><div class="who">Riverlea<small data-de="Google-Bewertung" data-en="Google review">Google-Bewertung</small></div></div>
+      <div class="tst"><div class="q">“</div><p data-de="Tolles Essen und toller Service. Alles kam frisch und warm an." data-en="Great food and great service. Everything arrived fresh and warm.">Tolles Essen und toller Service. Alles kam frisch und warm an.</p><div class="who">Leonid A.<small data-de="Local Guide" data-en="Local Guide">Local Guide</small></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="kontakt">
+  <div class="wrap">
+    <div class="logo">CIC<span style="color:var(--red)">ASSO</span></div>
+    <p data-de="Pizzeria · Erkrather Str. 188, 40233 Düsseldorf · Halal" data-en="Pizzeria · Erkrather Str. 188, 40233 Düsseldorf · Halal">Pizzeria · Erkrather Str. 188, 40233 Düsseldorf · Halal</p>
+    <p style="margin-top:8px"><a href="tel:+4921192418321">+49 211 92418321</a> · <a id="foot-wa" href="#">WhatsApp</a></p>
+    <div class="made">Redesign-Demo erstellt von <b>AI Solutions</b> (Ibrahim TK) · Webseiten &amp; Google-Optimierung · aisolutons@gmail.com</div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" title="WhatsApp">💬</a>
+
+<!-- CART BAR -->
+<div class="cartbar" id="cartbar">
+  <div class="in">
+    <div>
+      <div class="cart-sum"><span id="cartCount">0</span> <span data-de="Artikel" data-en="items">Artikel</span> · <b id="cartTotal">€0,00</b></div>
+      <div class="cart-list" id="cartList"></div>
+    </div>
+    <div class="cart-actions">
+      <button class="cart-clear" id="cartClear" data-de="Leeren" data-en="Clear">Leeren</button>
+      <a class="btn btn-wa" id="cartWa" href="#" data-de="🍕 Per WhatsApp bestellen" data-en="🍕 Order via WhatsApp">🍕 Per WhatsApp bestellen</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const WA="4915789566780"; // shop WhatsApp (mobile)
+  const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+  document.getElementById('fab').href=waLink("Hallo Pizzeria Cicasso, ich möchte gerne bestellen 🍕");
+  document.getElementById('foot-wa').href=waLink("Hallo Pizzeria Cicasso 👋");
+
+  // CART -> WhatsApp
+  const cart={};
+  const eur=n=>"€"+n.toFixed(2).replace('.',',');
+  function renderCart(){
+    let count=0,total=0,parts=[],lines=[];
+    for(const k in cart){const it=cart[k]; if(it.q>0){count+=it.q; total+=it.q*it.price; parts.push(it.q+"× "+k); lines.push("- "+it.q+"× "+k+" ("+eur(it.q*it.price)+")");}}
+    cartCount.textContent=count; cartTotal.textContent=eur(total); cartList.textContent=parts.join(", ");
+    document.getElementById('cartbar').classList.toggle('show',count>0);
+    const fab=document.getElementById('fab'); if(fab) fab.style.bottom=count>0?'96px':'20px';
+    const msg="Hallo Pizzeria Cicasso! 🍕 Ich möchte bestellen:\n"+lines.join("\n")+"\n\nGesamt: "+eur(total)+"\n\nName:\nAdresse (Lieferung) / Abholung:\nUhrzeit:";
+    document.getElementById('cartWa').href=waLink(msg);
+  }
+  document.querySelectorAll('.m-item').forEach(it=>{
+    const nm=it.querySelector('.nm'), pr=it.querySelector('.pr'); if(!nm||!pr) return;
+    const name=nm.textContent.replace(/SPEZIAL|SIGNATURE|BELIEBT|POPULAR/gi,'').trim();
+    const price=parseFloat(pr.textContent.replace(/[^0-9,]/g,'').replace(',','.'))||0;
+    const right=document.createElement('div'); right.className='m-right';
+    const btn=document.createElement('button'); btn.type='button'; btn.className='add-btn';
+    btn.setAttribute('data-de','+ Hinzufügen'); btn.setAttribute('data-en','+ Add'); btn.textContent='+ Hinzufügen';
+    pr.parentNode.insertBefore(right,pr); right.appendChild(pr); right.appendChild(btn);
+    btn.addEventListener('click',()=>{ cart[name]=cart[name]||{price:price,q:0}; cart[name].q++; renderCart(); });
+  });
+  document.getElementById('cartClear').addEventListener('click',()=>{ for(const k in cart) delete cart[k]; renderCart(); });
+
+  // RESERVATION -> WhatsApp
+  function reserve(e){
+    e.preventDefault();
+    const t="Hallo Pizzeria Cicasso! Ich möchte einen Tisch reservieren:\nName: "+rn.value+"\nPersonen: "+rp.value+"\nDatum/Uhrzeit: "+(rt.value||'-');
+    const m=document.getElementById('rmsg'); m.style.display='block'; m.textContent='✓ Danke! WhatsApp wird geöffnet…';
+    setTimeout(()=>{location.href=waLink(t);},700); return false;
+  }
+
+  // DE / EN
+  let en=false;
+  document.getElementById('langBtn').addEventListener('click',()=>{
+    en=!en;
+    document.documentElement.lang=en?'en':'de';
+    document.getElementById('langBtn').textContent=en?'DE':'EN';
+    document.querySelectorAll('[data-de]').forEach(el=>{const v=en?el.dataset.en:el.dataset.de; if(v)el.innerHTML=v;});
+  });
+</script>
+</body>
+</html>
