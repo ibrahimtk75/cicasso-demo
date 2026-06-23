@@ -76,7 +76,9 @@
   /* MENU */
   .menu{background:var(--paper)}
   .m-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px}
-  .m-item{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding:13px 0;align-items:baseline}
+  .m-item{display:flex;gap:14px;border-bottom:1px dashed var(--line);padding:14px 0;align-items:center}
+  .m-thumb{width:66px;height:66px;border-radius:10px;object-fit:cover;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.10)}
+  .m-main{flex:1}
   .m-item .nm{font-weight:700;font-size:16px}
   .m-item .ds{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:2px}
   .m-item .pr{color:var(--red);font-weight:700;font-size:16px;white-space:nowrap}
@@ -85,6 +87,21 @@
   .add-btn{background:var(--red);color:#fff;border:none;border-radius:8px;padding:7px 13px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s}
   .add-btn:hover{background:var(--red-d);transform:translateY(-1px)}
   .m-note{text-align:center;color:var(--muted);font-size:12px;margin-top:24px;font-style:italic}
+
+  /* VIDEO REVIEWS */
+  .vids{background:var(--char);color:#fff}
+  .vids .sec-head h2{color:#fff}.vids .sec-head p{color:#cabfae}
+  .vid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:860px;margin:0 auto}
+  .vid-card{background:#221d17;border:1px solid #3a322a;border-radius:16px;overflow:hidden;transition:.3s}
+  .vid-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .vid-card video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+  .vid-meta{padding:12px 14px;display:flex;align-items:center;justify-content:space-between}
+  .vid-meta .who{font-weight:600;font-size:14px;color:#fff}
+  .vid-meta .who small{display:block;color:#9d9384;font-weight:400}
+  .vid-meta .st{color:var(--gold);font-size:13px}
+  .vid-note{text-align:center;color:#9d9384;font-size:12px;margin-top:22px;font-style:italic}
+  @media(max-width:760px){.vid-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.vid-grid{grid-template-columns:1fr}}
 
   /* OFFERS */
   .offers{background:var(--cream)}
@@ -214,16 +231,16 @@
       <p data-de="Wähle deine Gerichte und sende die Bestellung mit einem Tipp per WhatsApp." data-en="Pick your dishes and send your order with one tap via WhatsApp.">Wähle deine Gerichte und sende die Bestellung mit einem Tipp per WhatsApp.</p>
     </div>
     <div class="m-grid">
-      <div class="m-item"><div><span class="nm">Pizza Margherita</span><span class="ds">Tomate, Mozzarella, Basilikum</span></div><span class="pr">€7,50</span></div>
-      <div class="m-item"><div><span class="nm">Pizza Salami</span><span class="ds">Tomate, Mozzarella, Salami</span></div><span class="pr">€9,00</span></div>
-      <div class="m-item"><div><span class="nm">Pizza Cicasso Spezial <span class="tag" data-de="SPEZIAL" data-en="SIGNATURE">SPEZIAL</span></span><span class="ds" data-de="Unsere Hausspezialität" data-en="Our house special">Unsere Hausspezialität</span></div><span class="pr">€11,50</span></div>
-      <div class="m-item"><div><span class="nm">Pizza Hawaii</span><span class="ds">Tomate, Mozzarella, Schinken, Ananas</span></div><span class="pr">€9,50</span></div>
-      <div class="m-item"><div><span class="nm">Pizzabrötchen <span class="tag" data-de="BELIEBT" data-en="POPULAR">BELIEBT</span></span><span class="ds" data-de="Knusprig gefüllt — der Cicasso-Klassiker" data-en="Crispy filled — the Cicasso classic">Knusprig gefüllt — der Cicasso-Klassiker</span></div><span class="pr">€8,50</span></div>
-      <div class="m-item"><div><span class="nm">Party Pizza 60×40 cm</span><span class="ds" data-de="Perfekt für Events &amp; Feiern" data-en="Perfect for events &amp; parties">Perfekt für Events &amp; Feiern</span></div><span class="pr">€26,90</span></div>
-      <div class="m-item"><div><span class="nm">Pasta Quattro Formaggi</span><span class="ds">Vier-Käse-Sauce</span></div><span class="pr">€9,50</span></div>
-      <div class="m-item"><div><span class="nm">Schnitzel mit Pommes</span><span class="ds">Wiener Art, hausgemacht</span></div><span class="pr">€12,90</span></div>
-      <div class="m-item"><div><span class="nm">Cheeseburger Menü</span><span class="ds" data-de="Mit Pommes &amp; Getränk" data-en="With fries &amp; drink">Mit Pommes &amp; Getränk</span></div><span class="pr">€11,90</span></div>
-      <div class="m-item"><div><span class="nm">Tiramisu</span><span class="ds" data-de="Hausgemacht" data-en="Homemade">Hausgemacht</span></div><span class="pr">€4,90</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=200&auto=format&fit=crop" alt="Margherita"><div class="m-main"><span class="nm">Pizza Margherita</span><span class="ds">Tomate, Mozzarella, Basilikum</span></div><span class="pr">€7,50</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=200&auto=format&fit=crop" alt="Salami"><div class="m-main"><span class="nm">Pizza Salami</span><span class="ds">Tomate, Mozzarella, Salami</span></div><span class="pr">€9,00</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=200&auto=format&fit=crop" alt="Cicasso Spezial"><div class="m-main"><span class="nm">Pizza Cicasso Spezial <span class="tag" data-de="SPEZIAL" data-en="SIGNATURE">SPEZIAL</span></span><span class="ds" data-de="Unsere Hausspezialität" data-en="Our house special">Unsere Hausspezialität</span></div><span class="pr">€11,50</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?q=80&w=200&auto=format&fit=crop" alt="Hawaii"><div class="m-main"><span class="nm">Pizza Hawaii</span><span class="ds">Tomate, Mozzarella, Schinken, Ananas</span></div><span class="pr">€9,50</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?q=80&w=200&auto=format&fit=crop" alt="Pizzabrötchen"><div class="m-main"><span class="nm">Pizzabrötchen <span class="tag" data-de="BELIEBT" data-en="POPULAR">BELIEBT</span></span><span class="ds" data-de="Knusprig gefüllt — der Cicasso-Klassiker" data-en="Crispy filled — the Cicasso classic">Knusprig gefüllt — der Cicasso-Klassiker</span></div><span class="pr">€8,50</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?q=80&w=200&auto=format&fit=crop" alt="Party Pizza"><div class="m-main"><span class="nm">Party Pizza 60×40 cm</span><span class="ds" data-de="Perfekt für Events &amp; Feiern" data-en="Perfect for events &amp; parties">Perfekt für Events &amp; Feiern</span></div><span class="pr">€26,90</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=200&auto=format&fit=crop" alt="Pasta"><div class="m-main"><span class="nm">Pasta Quattro Formaggi</span><span class="ds">Vier-Käse-Sauce</span></div><span class="pr">€9,50</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1599921841143-819065a55cc6?q=80&w=200&auto=format&fit=crop" alt="Schnitzel"><div class="m-main"><span class="nm">Schnitzel mit Pommes</span><span class="ds">Wiener Art, hausgemacht</span></div><span class="pr">€12,90</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=200&auto=format&fit=crop" alt="Burger"><div class="m-main"><span class="nm">Cheeseburger Menü</span><span class="ds" data-de="Mit Pommes &amp; Getränk" data-en="With fries &amp; drink">Mit Pommes &amp; Getränk</span></div><span class="pr">€11,90</span></div>
+      <div class="m-item"><img class="m-thumb" loading="lazy" src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=200&auto=format&fit=crop" alt="Tiramisu"><div class="m-main"><span class="nm">Tiramisu</span><span class="ds" data-de="Hausgemacht" data-en="Homemade">Hausgemacht</span></div><span class="pr">€4,90</span></div>
     </div>
     <p class="m-note" data-de="Beispielpreise zur Demonstration — die vollständige Karte wird mit euren echten Preisen aktualisiert." data-en="Indicative demo prices — the full menu will be updated with your real prices.">Beispielpreise zur Demonstration — die vollständige Karte wird mit euren echten Preisen aktualisiert.</p>
   </div>
@@ -293,6 +310,38 @@
         <div class="map-embed"><iframe loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Pizzeria+Cicasso+Erkrather+Str+188+D%C3%BCsseldorf&output=embed"></iframe></div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- VIDEO REVIEWS -->
+<section class="vids">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" style="color:var(--gold)" data-de="Video-Bewertungen" data-en="Video reviews">Video-Bewertungen</div>
+      <h2 data-de="Echte Gäste, echte Reaktionen" data-en="Real guests, real reactions">Echte Gäste, echte Reaktionen</h2>
+      <p data-de="Kurze Videoclips sagen mehr als 1000 Worte — perfekt für Instagram &amp; eure Webseite." data-en="Short video clips say more than 1000 words — perfect for Instagram & your website.">Kurze Videoclips sagen mehr als 1000 Worte — perfekt für Instagram &amp; eure Webseite.</p>
+    </div>
+    <div class="vid-grid">
+      <div class="vid-card">
+        <video muted loop autoplay playsinline preload="metadata" poster="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=600&auto=format&fit=crop">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-pizza-with-pepperoni-and-cheese-on-a-table-43276-large.mp4" type="video/mp4">
+        </video>
+        <div class="vid-meta"><div class="who">Riverlea<small data-de="Gast" data-en="Guest">Gast</small></div><div class="st">★★★★★</div></div>
+      </div>
+      <div class="vid-card">
+        <video muted loop autoplay playsinline preload="metadata" poster="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?q=80&w=600&auto=format&fit=crop">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-chef-spinning-a-pizza-dough-43273-large.mp4" type="video/mp4">
+        </video>
+        <div class="vid-meta"><div class="who">Ali H.<small data-de="Stammgast" data-en="Regular">Stammgast</small></div><div class="st">★★★★★</div></div>
+      </div>
+      <div class="vid-card">
+        <video muted loop autoplay playsinline preload="metadata" poster="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?q=80&w=600&auto=format&fit=crop">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-pizza-rotating-in-a-restaurant-43271-large.mp4" type="video/mp4">
+        </video>
+        <div class="vid-meta"><div class="who">Leonid A.<small>Local Guide</small></div><div class="st">★★★★★</div></div>
+      </div>
+    </div>
+    <p class="vid-note" data-de="Demo-Clips — hier erscheinen eure echten Kundenvideos &amp; Instagram-Reels." data-en="Demo clips — your real customer videos & Instagram reels will appear here.">Demo-Clips — hier erscheinen eure echten Kundenvideos &amp; Instagram-Reels.</p>
   </div>
 </section>
 
